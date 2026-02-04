@@ -1,0 +1,26 @@
+#navbar-placeholder .navbar {
+  background-color: #271f99; /* Dark background */
+  padding: 1rem 2rem;
+}
+ 
+/* Style the list of links */
+#navbar-placeholder .nav-links {
+  list-style: none; /* Remove bullet points */
+  margin: 0;
+  padding: 0;
+  display: flex; /* Arrange links horizontally */
+  gap: 2rem; /* Space between links */
+}
+ 
+/* Style individual links */
+#navbar-placeholder .nav-links a {
+  color: white; /* White text */
+  text-decoration: none; /* Remove underline */
+  font-size: 1.1rem;
+  font-family: 'Courier New', Courier, monospace;
+}
+ 
+/* Hover effect */
+#navbar-placeholder .nav-links a:hover {
+  color: #ffd700; /* Gold on hover */
+}
